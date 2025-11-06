@@ -1,0 +1,13 @@
+{
+  "functions": [
+    {
+      "id": "HaleonApiTestCaaS",
+      "name": "CaaSTesting",
+      "description": "Figuring out this CaaS stuff",
+      "path": "functions/haleonApi.js",
+      "entryFile": "functions/haleonApi.ts",
+      "allowNetworks": ["https://c095e295a1c2.ngrok-free.app"],
+      "accepts": ["graphql.field.mapping", "graphql.query"]
+    }
+  ]
+}
